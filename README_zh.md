@@ -209,5 +209,5 @@ luarocks make lua-webp-scm-1.rockspec
 
 ## 许可证
 
-MIT，见 [LICENSE](LICENSE)。vendored libwebp 树为 BSD 许可（见
+MITNC-1.0，见 [LICENSE](LICENSE)。vendored libwebp 树为 BSD 许可（见
 `third_party/libwebp/COPYING` 和 `third_party/libwebp/PATENTS`）。

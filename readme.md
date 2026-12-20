@@ -221,5 +221,5 @@ Lua package path.
 
 ## License
 
-MIT. See [LICENSE](LICENSE). The vendored libwebp tree is BSD-licensed
+MITNC-1.0. See [LICENSE](LICENSE). The vendored libwebp tree is BSD-licensed
 (see `third_party/libwebp/COPYING` and `third_party/libwebp/PATENTS`).

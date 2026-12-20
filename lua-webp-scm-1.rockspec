@@ -8,7 +8,7 @@ description = {
   detailed = "Lua C extension exposing cwebp/dwebp-style conversion between " ..
              "WebP and PNG/JPEG/TIFF/PPM/PAM/BMP formats, plus full encoder " ..
              "and decoder configuration.",
-  license = "MIT",
+  license = "LicenseRef-MITNC-1.0",
   homepage = "https://github.com/Nuctori/lua_webp",
 }
 dependencies = {
